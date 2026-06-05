@@ -147,10 +147,14 @@ activemq-data/
 # SageMath parsed files
 *.sage.py
 
+# Local alarm data (optional override of ~/.better-alarmclock)
+.alarms.json
+
 # Environments
 .env
 .envrc
 .venv
+myenv/
 env/
 venv/
 ENV/

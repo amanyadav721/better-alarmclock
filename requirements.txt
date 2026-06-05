@@ -1,0 +1,2 @@
+# IANA timezone database (needed on Windows; harmless elsewhere)
+tzdata>=2024.1
